@@ -6318,7 +6318,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 187094394816719379, guid: 14ecee11ba143f948bf936e3c9f9671a, type: 3}
       propertyPath: isAtttack
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 269951451504950142, guid: 14ecee11ba143f948bf936e3c9f9671a, type: 3}
       propertyPath: m_SortingOrder
